@@ -1,0 +1,43 @@
+@media screen {
+  body { padding-top: 18px; }
+  main { padding-top: 0; }
+  .resume-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 30px;
+    background: white;
+    border-bottom: 1px solid var(--rule);
+    color: var(--mute);
+    font-size: 14px;
+    font-weight: 540;
+  }
+  .resume-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 52px;
+    gap: 7px;
+    text-decoration: none;
+  }
+  .resume-nav a[aria-current] {
+    color: var(--green);
+    font-weight: 650;
+    box-shadow: 0 2px var(--green);
+  }
+  .resume-nav .pdf { margin-left: auto; color: var(--green); }
+  .resume-nav .pdf svg { width: 17px; height: 17px; }
+  .resume-nav .pdf:hover { text-decoration: underline; }
+  @media (max-width: 1000px) {
+    body { padding-top: 0; }
+  }
+  @media (max-width: 665px) {
+    .resume-nav { gap: 18px; font-size: 13px; margin-bottom: 22px; }
+    .resume-nav a { min-height: 46px; }
+  }
+}
+@media print {
+  .resume-nav { display: none; }
+}

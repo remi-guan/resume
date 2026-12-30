@@ -5,6 +5,7 @@ from shutil import copyfile
 SITE = Path(__file__).resolve().parent
 ROOT = SITE.parent
 OUT = ROOT / "_site"
+SITE_URL = "https://resume.remi-guan.com/"
 
 
 def render(language: str) -> None:
@@ -36,8 +37,10 @@ def render(language: str) -> None:
   </a>
 </nav>
 """
-    head = f"""<link rel="alternate" hreflang="zh-CN" href="{base}">
-<link rel="alternate" hreflang="en" href="{base}en/">
+    canonical = SITE_URL if chinese else SITE_URL + "en/"
+    head = f"""<link rel="canonical" href="{canonical}">
+<link rel="alternate" hreflang="zh-CN" href="{SITE_URL}">
+<link rel="alternate" hreflang="en" href="{SITE_URL}en/">
 <link rel="stylesheet" href="{base}site.css">
 </head>"""
     html = content.replace("</head>", head)

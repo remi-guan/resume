@@ -1,9 +1,9 @@
 # Remi Guan · 管仁夫
 
-Senior Full-Stack Engineer · AI Applications  
-高级全栈工程师 · AI 应用开发
+Senior Full-Stack Engineer · AI Agents<br>
+高级全栈工程师 · AI Agent 开发
 
-[在线简历](https://remi-guan.github.io/resume/) · [English résumé](https://remi-guan.github.io/resume/en/)
+[在线简历](https://resume.remi-guan.com/) · [English résumé](https://resume.remi-guan.com/en/)
 
 | Language / 语言 | PDF | Editable source / 可编辑源文件 |
 | --- | --- | --- |
